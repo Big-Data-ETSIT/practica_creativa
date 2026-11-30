@@ -95,7 +95,7 @@ The following list includes some links with the installation procedure for each 
    $ docker run --name mongo -d -p 27017:27017 mongo:7.0.17 #or mongo:4.0 if mongo 6.0 fails
    ```
  - [Spark](https://spark.apache.org/docs/latest/) (Mandatory version 4.1.1 -> you can install it with sdkman)
- - [Scala](https://www.scala-lang.org)(Mandatory version 2.13.0 -> you can install it with sdkman)
+ - [Scala](https://www.scala-lang.org)(Mandatory version 2.13 -> you can install it with sdkman)
  - [Kafka](https://kafka.apache.org/quickstart) (Mandatory version kafka_2.13_4.2.0 with KRaft)
 
  ### Create and use Python venv
@@ -261,10 +261,10 @@ The following list includes some links with the installation procedure for each 
   
 Please, note that in order to use spark-submit you first need to compile the code and build a JAR file using sbt. Also, when running the spark-submit command, you have to add at least these two packages with the --packages option:
   ```
-  --packages org.mongodb.spark:mongo-spark-connector_2.12:10.4.1,org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.3
+  --packages org.mongodb.spark:mongo-spark-connector_2.13:10.4.1,org.apache.spark:spark-sql-kafka-0-10_2.13:4.1.1
      
   ``` 
-   Be carefull with the packages version because if you are using another version of spark, kafka or mongo you have to choose the correspondent version to your installation. This packages work with Spark 3.5.3, kafka_2.12-3.9.0 and mongo superior to 6.0
+   Be carefull with the packages version because if you are using another version of spark, kafka or mongo you have to choose the correspondent version to your installation. Use mongo superior to 6.0
   
   ## Start the prediction request Web Application
   
