@@ -13,6 +13,8 @@ ch03/static
 ch06/web/static
 *.pyc
 tmp
+.runtime
+env
 .idea
 kafka
 zeppelin
